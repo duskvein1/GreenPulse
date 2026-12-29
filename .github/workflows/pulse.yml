@@ -1,0 +1,45 @@
+name: GreenPulse
+
+on:
+  schedule:
+    - cron: '17 4,14 * * *'
+  workflow_dispatch:
+  push:
+    paths:
+      - '.github/workflows/pulse.yml'
+      - 'pulse.py'
+
+permissions:
+  contents: write
+
+concurrency:
+  group: greenpulse-daily
+  cancel-in-progress: false
+
+jobs:
+  snapshot:
+    if: github.ref_name == github.event.repository.default_branch && github.repository == 'duskvein1/GreenPulse'
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    env:
+      TZ: Asia/Riyadh
+    steps:
+      - uses: actions/checkout@v6
+        with:
+          ref: ${{ github.event.repository.default_branch }}
+      - name: Record public profile metrics
+        env:
+          GH_TOKEN: ${{ github.token }}
+        shell: bash
+        run: |
+          gh api users/duskvein1 | python3 pulse.py
+          git add -- history.csv
+          if git diff --cached --quiet; then
+            echo "Today's snapshot already exists." >> "$GITHUB_STEP_SUMMARY"
+            exit 0
+          fi
+          git config user.name duskvein1
+          git config user.email 324696457+duskvein1@users.noreply.github.com
+          git commit -m "GreenPulse: automated profile snapshot $(date +%F)"
+          git push origin HEAD:"$GITHUB_REF"
+          echo "Saved today's public profile metrics." >> "$GITHUB_STEP_SUMMARY"
