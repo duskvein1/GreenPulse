@@ -33,3 +33,32 @@ class SnapshotTests(unittest.TestCase):
         with self.assertRaises(ValueError):
             record(self.profile, "2027-01-01", self.history)
         self.assertEqual(self.history.read_text(), "unexpected\n")
+
+
+class ColorTests(unittest.TestCase):
+    def test_draw_once_and_preserve_history(self):
+        from daily_color import PALETTE, update_calendar
+        from unittest.mock import patch
+        from xml.etree import ElementTree
+
+        with tempfile.TemporaryDirectory() as tmp, patch("daily_color.secrets.choice", side_effect=PALETTE) as draw:
+            folder = Path(tmp)
+            for i, day in enumerate(("2026-12-31", "2027-01-01", "2028-02-29", "2028-07-31")):
+                update_calendar(day, folder)
+                svg = folder / "calendar.svg"
+                first = svg.read_bytes()
+                self.assertIn(PALETTE[i], ElementTree.fromstring(first)[0].text)
+                update_calendar(day, folder)
+                self.assertEqual(svg.read_bytes(), first)
+                self.assertEqual(draw.call_count, i + 1)
+            self.assertEqual(len((folder / "colors.csv").read_text().splitlines()), 5)
+
+    def test_reject_invalid_color(self):
+        from daily_color import update_calendar
+        with tempfile.TemporaryDirectory() as tmp:
+            folder = Path(tmp)
+            data = "date,color\n2026-12-30,invalid\n"
+            (folder / "colors.csv").write_text(data)
+            with self.assertRaises(ValueError):
+                update_calendar("2026-12-31", folder)
+            self.assertEqual((folder / "colors.csv").read_text(), data)

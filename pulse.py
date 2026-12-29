@@ -7,6 +7,8 @@ from datetime import datetime
 from pathlib import Path
 from zoneinfo import ZoneInfo
 
+from daily_color import update_calendar
+
 METRICS = ("public_repos", "public_gists", "followers", "following")
 HEADER = ("date", *METRICS)
 
@@ -37,3 +39,4 @@ def record(profile, day, path):
 if __name__ == "__main__":
     today = datetime.now(ZoneInfo("Asia/Riyadh")).date().isoformat()
     record(json.load(sys.stdin), today, Path("history.csv"))
+    update_calendar(today, Path("."))
