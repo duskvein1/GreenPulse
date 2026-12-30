@@ -1,18 +1,18 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="840" height="352" viewBox="0 0 840 352" role="img">
-<title>GreenPulse • Random color for 2026-12-30: #17622E</title>
+<title>GreenPulse • Random color for 2026-12-31: #329C46</title>
 <rect width="840" height="352" rx="22" fill="#0D1117"/>
 <path d="M382 34V318" stroke="#2A323C"/>
 <g font-family="DejaVu Sans, sans-serif" fill="#F0F6FC">
 <path d="M36 48H47L53 35L61 60L67 48H81" stroke="#56D364" stroke-width="3.5" stroke-linejoin="round" fill="none"/>
 <text x="94" y="55" font-size="23" font-weight="bold">GreenPulse</text>
 <text x="36" y="108" font-size="13" fill="#A6B2C0" letter-spacing="2">DAILY COLOR  /  RIYADH</text>
-<rect x="36" y="128" width="306" height="88" rx="13" fill="#17622E" stroke="#FFFFFF" stroke-opacity=".17"/>
-<text x="36" y="258" font-family="DejaVu Sans Mono, monospace" font-size="25">#17622E</text>
-<text x="342" y="257" text-anchor="end" font-size="16" fill="#B7C3CF">30 Dec 2026</text>
+<rect x="36" y="128" width="306" height="88" rx="13" fill="#329C46" stroke="#FFFFFF" stroke-opacity=".17"/>
+<text x="36" y="258" font-family="DejaVu Sans Mono, monospace" font-size="25">#329C46</text>
+<text x="342" y="257" text-anchor="end" font-size="16" fill="#B7C3CF">31 Dec 2026</text>
 <g text-anchor="middle">
 <rect x="36" y="290" width="69" height="22" rx="6" fill="#083B1D"/>
-<rect x="111" y="286" width="77" height="30" rx="9" stroke="#E6EDF3" fill="none"/>
 <rect x="115" y="290" width="69" height="22" rx="6" fill="#17622E"/>
+<rect x="190" y="286" width="77" height="30" rx="9" stroke="#E6EDF3" fill="none"/>
 <rect x="194" y="290" width="69" height="22" rx="6" fill="#329C46"/>
 <rect x="273" y="290" width="69" height="22" rx="6" fill="#56D364"/>
 <text x="610" y="55" font-size="21" font-weight="bold">December 2026</text>
@@ -81,8 +81,8 @@
 <text x="502" y="273" font-size="14" fill="#91A0B0">28</text>
 <rect x="534" y="253" width="44" height="30" rx="7" fill="#171E27"/>
 <text x="556" y="273" font-size="14" fill="#91A0B0">29</text>
-<rect x="588" y="253" width="44" height="30" rx="7" fill="#17622E" stroke="#FFFFFF" stroke-width="2"/>
+<rect x="588" y="253" width="44" height="30" rx="7" fill="#17622E"/>
 <text x="610" y="273" font-size="14" fill="#FFFFFF">30</text>
-<rect x="642" y="253" width="44" height="30" rx="7" fill="#171E27"/>
-<text x="664" y="273" font-size="14" fill="#91A0B0">31</text>
+<rect x="642" y="253" width="44" height="30" rx="7" fill="#329C46" stroke="#FFFFFF" stroke-width="2"/>
+<text x="664" y="273" font-size="14" fill="#08110A">31</text>
 </g></g></svg>
