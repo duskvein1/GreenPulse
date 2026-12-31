@@ -1,21 +1,21 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="840" height="352" viewBox="0 0 840 352" role="img">
-<title>GreenPulse • Random color for 2026-12-31: #329C46</title>
+<title>GreenPulse • Random color for 2027-01-01: #56D364</title>
 <rect width="840" height="352" rx="22" fill="#0D1117"/>
 <path d="M382 34V318" stroke="#2A323C"/>
 <g font-family="DejaVu Sans, sans-serif" fill="#F0F6FC">
 <path d="M36 48H47L53 35L61 60L67 48H81" stroke="#56D364" stroke-width="3.5" stroke-linejoin="round" fill="none"/>
 <text x="94" y="55" font-size="23" font-weight="bold">GreenPulse</text>
 <text x="36" y="108" font-size="13" fill="#A6B2C0" letter-spacing="2">DAILY COLOR  /  RIYADH</text>
-<rect x="36" y="128" width="306" height="88" rx="13" fill="#329C46" stroke="#FFFFFF" stroke-opacity=".17"/>
-<text x="36" y="258" font-family="DejaVu Sans Mono, monospace" font-size="25">#329C46</text>
-<text x="342" y="257" text-anchor="end" font-size="16" fill="#B7C3CF">31 Dec 2026</text>
+<rect x="36" y="128" width="306" height="88" rx="13" fill="#56D364" stroke="#FFFFFF" stroke-opacity=".17"/>
+<text x="36" y="258" font-family="DejaVu Sans Mono, monospace" font-size="25">#56D364</text>
+<text x="342" y="257" text-anchor="end" font-size="16" fill="#B7C3CF">01 Jan 2027</text>
 <g text-anchor="middle">
 <rect x="36" y="290" width="69" height="22" rx="6" fill="#083B1D"/>
 <rect x="115" y="290" width="69" height="22" rx="6" fill="#17622E"/>
-<rect x="190" y="286" width="77" height="30" rx="9" stroke="#E6EDF3" fill="none"/>
 <rect x="194" y="290" width="69" height="22" rx="6" fill="#329C46"/>
+<rect x="269" y="286" width="77" height="30" rx="9" stroke="#E6EDF3" fill="none"/>
 <rect x="273" y="290" width="69" height="22" rx="6" fill="#56D364"/>
-<text x="610" y="55" font-size="21" font-weight="bold">December 2026</text>
+<text x="610" y="55" font-size="21" font-weight="bold">January 2027</text>
 <text x="448" y="92" font-size="13" fill="#A6B2C0">Sun</text>
 <text x="502" y="92" font-size="13" fill="#A6B2C0">Mon</text>
 <text x="556" y="92" font-size="13" fill="#A6B2C0">Tue</text>
@@ -23,66 +23,66 @@
 <text x="664" y="92" font-size="13" fill="#A6B2C0">Thu</text>
 <text x="718" y="92" font-size="13" fill="#A6B2C0">Fri</text>
 <text x="772" y="92" font-size="13" fill="#A6B2C0">Sat</text>
-<rect x="534" y="109" width="44" height="30" rx="7" fill="#171E27"/>
-<text x="556" y="129" font-size="14" fill="#91A0B0">1</text>
-<rect x="588" y="109" width="44" height="30" rx="7" fill="#171E27"/>
-<text x="610" y="129" font-size="14" fill="#91A0B0">2</text>
-<rect x="642" y="109" width="44" height="30" rx="7" fill="#171E27"/>
-<text x="664" y="129" font-size="14" fill="#91A0B0">3</text>
-<rect x="696" y="109" width="44" height="30" rx="7" fill="#171E27"/>
-<text x="718" y="129" font-size="14" fill="#91A0B0">4</text>
+<rect x="696" y="109" width="44" height="30" rx="7" fill="#56D364" stroke="#FFFFFF" stroke-width="2"/>
+<text x="718" y="129" font-size="14" fill="#08110A">1</text>
 <rect x="750" y="109" width="44" height="30" rx="7" fill="#171E27"/>
-<text x="772" y="129" font-size="14" fill="#91A0B0">5</text>
+<text x="772" y="129" font-size="14" fill="#91A0B0">2</text>
 <rect x="426" y="145" width="44" height="30" rx="7" fill="#171E27"/>
-<text x="448" y="165" font-size="14" fill="#91A0B0">6</text>
+<text x="448" y="165" font-size="14" fill="#91A0B0">3</text>
 <rect x="480" y="145" width="44" height="30" rx="7" fill="#171E27"/>
-<text x="502" y="165" font-size="14" fill="#91A0B0">7</text>
+<text x="502" y="165" font-size="14" fill="#91A0B0">4</text>
 <rect x="534" y="145" width="44" height="30" rx="7" fill="#171E27"/>
-<text x="556" y="165" font-size="14" fill="#91A0B0">8</text>
+<text x="556" y="165" font-size="14" fill="#91A0B0">5</text>
 <rect x="588" y="145" width="44" height="30" rx="7" fill="#171E27"/>
-<text x="610" y="165" font-size="14" fill="#91A0B0">9</text>
+<text x="610" y="165" font-size="14" fill="#91A0B0">6</text>
 <rect x="642" y="145" width="44" height="30" rx="7" fill="#171E27"/>
-<text x="664" y="165" font-size="14" fill="#91A0B0">10</text>
+<text x="664" y="165" font-size="14" fill="#91A0B0">7</text>
 <rect x="696" y="145" width="44" height="30" rx="7" fill="#171E27"/>
-<text x="718" y="165" font-size="14" fill="#91A0B0">11</text>
+<text x="718" y="165" font-size="14" fill="#91A0B0">8</text>
 <rect x="750" y="145" width="44" height="30" rx="7" fill="#171E27"/>
-<text x="772" y="165" font-size="14" fill="#91A0B0">12</text>
+<text x="772" y="165" font-size="14" fill="#91A0B0">9</text>
 <rect x="426" y="181" width="44" height="30" rx="7" fill="#171E27"/>
-<text x="448" y="201" font-size="14" fill="#91A0B0">13</text>
+<text x="448" y="201" font-size="14" fill="#91A0B0">10</text>
 <rect x="480" y="181" width="44" height="30" rx="7" fill="#171E27"/>
-<text x="502" y="201" font-size="14" fill="#91A0B0">14</text>
+<text x="502" y="201" font-size="14" fill="#91A0B0">11</text>
 <rect x="534" y="181" width="44" height="30" rx="7" fill="#171E27"/>
-<text x="556" y="201" font-size="14" fill="#91A0B0">15</text>
+<text x="556" y="201" font-size="14" fill="#91A0B0">12</text>
 <rect x="588" y="181" width="44" height="30" rx="7" fill="#171E27"/>
-<text x="610" y="201" font-size="14" fill="#91A0B0">16</text>
+<text x="610" y="201" font-size="14" fill="#91A0B0">13</text>
 <rect x="642" y="181" width="44" height="30" rx="7" fill="#171E27"/>
-<text x="664" y="201" font-size="14" fill="#91A0B0">17</text>
+<text x="664" y="201" font-size="14" fill="#91A0B0">14</text>
 <rect x="696" y="181" width="44" height="30" rx="7" fill="#171E27"/>
-<text x="718" y="201" font-size="14" fill="#91A0B0">18</text>
+<text x="718" y="201" font-size="14" fill="#91A0B0">15</text>
 <rect x="750" y="181" width="44" height="30" rx="7" fill="#171E27"/>
-<text x="772" y="201" font-size="14" fill="#91A0B0">19</text>
+<text x="772" y="201" font-size="14" fill="#91A0B0">16</text>
 <rect x="426" y="217" width="44" height="30" rx="7" fill="#171E27"/>
-<text x="448" y="237" font-size="14" fill="#91A0B0">20</text>
+<text x="448" y="237" font-size="14" fill="#91A0B0">17</text>
 <rect x="480" y="217" width="44" height="30" rx="7" fill="#171E27"/>
-<text x="502" y="237" font-size="14" fill="#91A0B0">21</text>
+<text x="502" y="237" font-size="14" fill="#91A0B0">18</text>
 <rect x="534" y="217" width="44" height="30" rx="7" fill="#171E27"/>
-<text x="556" y="237" font-size="14" fill="#91A0B0">22</text>
+<text x="556" y="237" font-size="14" fill="#91A0B0">19</text>
 <rect x="588" y="217" width="44" height="30" rx="7" fill="#171E27"/>
-<text x="610" y="237" font-size="14" fill="#91A0B0">23</text>
+<text x="610" y="237" font-size="14" fill="#91A0B0">20</text>
 <rect x="642" y="217" width="44" height="30" rx="7" fill="#171E27"/>
-<text x="664" y="237" font-size="14" fill="#91A0B0">24</text>
+<text x="664" y="237" font-size="14" fill="#91A0B0">21</text>
 <rect x="696" y="217" width="44" height="30" rx="7" fill="#171E27"/>
-<text x="718" y="237" font-size="14" fill="#91A0B0">25</text>
+<text x="718" y="237" font-size="14" fill="#91A0B0">22</text>
 <rect x="750" y="217" width="44" height="30" rx="7" fill="#171E27"/>
-<text x="772" y="237" font-size="14" fill="#91A0B0">26</text>
+<text x="772" y="237" font-size="14" fill="#91A0B0">23</text>
 <rect x="426" y="253" width="44" height="30" rx="7" fill="#171E27"/>
-<text x="448" y="273" font-size="14" fill="#91A0B0">27</text>
+<text x="448" y="273" font-size="14" fill="#91A0B0">24</text>
 <rect x="480" y="253" width="44" height="30" rx="7" fill="#171E27"/>
-<text x="502" y="273" font-size="14" fill="#91A0B0">28</text>
+<text x="502" y="273" font-size="14" fill="#91A0B0">25</text>
 <rect x="534" y="253" width="44" height="30" rx="7" fill="#171E27"/>
-<text x="556" y="273" font-size="14" fill="#91A0B0">29</text>
-<rect x="588" y="253" width="44" height="30" rx="7" fill="#17622E"/>
-<text x="610" y="273" font-size="14" fill="#FFFFFF">30</text>
-<rect x="642" y="253" width="44" height="30" rx="7" fill="#329C46" stroke="#FFFFFF" stroke-width="2"/>
-<text x="664" y="273" font-size="14" fill="#08110A">31</text>
+<text x="556" y="273" font-size="14" fill="#91A0B0">26</text>
+<rect x="588" y="253" width="44" height="30" rx="7" fill="#171E27"/>
+<text x="610" y="273" font-size="14" fill="#91A0B0">27</text>
+<rect x="642" y="253" width="44" height="30" rx="7" fill="#171E27"/>
+<text x="664" y="273" font-size="14" fill="#91A0B0">28</text>
+<rect x="696" y="253" width="44" height="30" rx="7" fill="#171E27"/>
+<text x="718" y="273" font-size="14" fill="#91A0B0">29</text>
+<rect x="750" y="253" width="44" height="30" rx="7" fill="#171E27"/>
+<text x="772" y="273" font-size="14" fill="#91A0B0">30</text>
+<rect x="426" y="289" width="44" height="30" rx="7" fill="#171E27"/>
+<text x="448" y="309" font-size="14" fill="#91A0B0">31</text>
 </g></g></svg>
