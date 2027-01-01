@@ -1,19 +1,19 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="840" height="352" viewBox="0 0 840 352" role="img">
-<title>GreenPulse • Random color for 2027-01-01: #56D364</title>
+<title>GreenPulse • Random color for 2027-01-02: #17622E</title>
 <rect width="840" height="352" rx="22" fill="#0D1117"/>
 <path d="M382 34V318" stroke="#2A323C"/>
 <g font-family="DejaVu Sans, sans-serif" fill="#F0F6FC">
 <path d="M36 48H47L53 35L61 60L67 48H81" stroke="#56D364" stroke-width="3.5" stroke-linejoin="round" fill="none"/>
 <text x="94" y="55" font-size="23" font-weight="bold">GreenPulse</text>
 <text x="36" y="108" font-size="13" fill="#A6B2C0" letter-spacing="2">DAILY COLOR  /  RIYADH</text>
-<rect x="36" y="128" width="306" height="88" rx="13" fill="#56D364" stroke="#FFFFFF" stroke-opacity=".17"/>
-<text x="36" y="258" font-family="DejaVu Sans Mono, monospace" font-size="25">#56D364</text>
-<text x="342" y="257" text-anchor="end" font-size="16" fill="#B7C3CF">01 Jan 2027</text>
+<rect x="36" y="128" width="306" height="88" rx="13" fill="#17622E" stroke="#FFFFFF" stroke-opacity=".17"/>
+<text x="36" y="258" font-family="DejaVu Sans Mono, monospace" font-size="25">#17622E</text>
+<text x="342" y="257" text-anchor="end" font-size="16" fill="#B7C3CF">02 Jan 2027</text>
 <g text-anchor="middle">
 <rect x="36" y="290" width="69" height="22" rx="6" fill="#083B1D"/>
+<rect x="111" y="286" width="77" height="30" rx="9" stroke="#E6EDF3" fill="none"/>
 <rect x="115" y="290" width="69" height="22" rx="6" fill="#17622E"/>
 <rect x="194" y="290" width="69" height="22" rx="6" fill="#329C46"/>
-<rect x="269" y="286" width="77" height="30" rx="9" stroke="#E6EDF3" fill="none"/>
 <rect x="273" y="290" width="69" height="22" rx="6" fill="#56D364"/>
 <text x="610" y="55" font-size="21" font-weight="bold">January 2027</text>
 <text x="448" y="92" font-size="13" fill="#A6B2C0">Sun</text>
@@ -23,10 +23,10 @@
 <text x="664" y="92" font-size="13" fill="#A6B2C0">Thu</text>
 <text x="718" y="92" font-size="13" fill="#A6B2C0">Fri</text>
 <text x="772" y="92" font-size="13" fill="#A6B2C0">Sat</text>
-<rect x="696" y="109" width="44" height="30" rx="7" fill="#56D364" stroke="#FFFFFF" stroke-width="2"/>
+<rect x="696" y="109" width="44" height="30" rx="7" fill="#56D364"/>
 <text x="718" y="129" font-size="14" fill="#08110A">1</text>
-<rect x="750" y="109" width="44" height="30" rx="7" fill="#171E27"/>
-<text x="772" y="129" font-size="14" fill="#91A0B0">2</text>
+<rect x="750" y="109" width="44" height="30" rx="7" fill="#17622E" stroke="#FFFFFF" stroke-width="2"/>
+<text x="772" y="129" font-size="14" fill="#FFFFFF">2</text>
 <rect x="426" y="145" width="44" height="30" rx="7" fill="#171E27"/>
 <text x="448" y="165" font-size="14" fill="#91A0B0">3</text>
 <rect x="480" y="145" width="44" height="30" rx="7" fill="#171E27"/>
